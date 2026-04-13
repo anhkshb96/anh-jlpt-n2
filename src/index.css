@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* Be Vietnam Pro xử lý Latin/tiếng Việt; font Nhật fallback cho ký tự CJK */
+  font-family: 'Be Vietnam Pro', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Đoạn văn tiếng Nhật: ưu tiên font CJK, kích thước lớn cho dễ đọc */
+.passage-text {
+  font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', system-ui, sans-serif;
+  font-size: 1.1rem;
+  line-height: 2;
+  letter-spacing: 0.02em;
+}
+
+@keyframes pulse-red {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.timer-pulse {
+  animation: pulse-red 1s ease-in-out infinite;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+@keyframes slide-down {
+  from { opacity: 0; max-height: 0; }
+  to { opacity: 1; max-height: 200px; }
+}
+
+.slide-down {
+  animation: slide-down 0.25s ease-out;
+  overflow: hidden;
+}
+
+.option-btn {
+  @apply w-full text-left px-4 py-3 rounded-lg border-2 transition-all duration-150 min-h-[44px] flex items-start gap-3 text-sm leading-relaxed;
+}
+
+.option-btn-default {
+  @apply border-gray-200 bg-white hover:border-indigo-300 hover:bg-indigo-50;
+}
+
+.option-btn-selected {
+  @apply border-indigo-500 bg-indigo-50 font-medium;
+}
+
+.option-btn-correct {
+  @apply border-green-500 bg-green-50 text-green-800;
+}
+
+.option-btn-wrong {
+  @apply border-red-400 bg-red-50 text-red-800;
+}
+
+.option-btn-disabled {
+  @apply cursor-not-allowed opacity-70;
+}
+
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-100 p-5;
+}

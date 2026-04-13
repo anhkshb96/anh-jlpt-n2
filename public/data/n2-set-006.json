@@ -1,0 +1,165 @@
+{
+  "id": "n2-set-006",
+  "level": "N2",
+  "title": "質問しやすい職場をつくるには",
+  "type": "medium",
+  "recommendedTimeSec": 540,
+  "intro": "Dạng 中文読解 — bài luận ngắn về môi trường làm việc. Hãy theo dõi lập luận từng đoạn, phân biệt vấn đề — phân tích — giải pháp, đồng thời xác định đúng quan điểm của tác giả.",
+  "vocabPreview": [
+    {
+      "word": "指導",
+      "reading": "しどう",
+      "meaningVi": "chỉ dẫn, hướng dẫn",
+      "hint": "Thường dùng khi người có kinh nghiệm hướng dẫn người mới trong công việc hoặc học tập."
+    },
+    {
+      "word": "成長",
+      "reading": "せいちょう",
+      "meaningVi": "sự trưởng thành, sự phát triển",
+      "hint": "Trong bài, từ này gắn với việc phát triển năng lực làm việc của nhân viên mới."
+    },
+    {
+      "word": "積極的",
+      "reading": "せっきょくてき",
+      "meaningVi": "tích cực, chủ động",
+      "hint": "Hay xuất hiện khi nói về thái độ học hỏi hoặc tham gia công việc."
+    },
+    {
+      "word": "遠慮",
+      "reading": "えんりょ",
+      "meaningVi": "e dè, ngại ngần, giữ ý",
+      "hint": "Trong giao tiếp: không nói ra hoặc không hành động vì ngại làm phiền người khác."
+    },
+    {
+      "word": "雰囲気",
+      "reading": "ふんいき",
+      "meaningVi": "bầu không khí, không khí (tại nơi làm việc)",
+      "hint": "Ở đây chỉ bầu không khí tại nơi làm việc có tạo điều kiện dễ đặt câu hỏi hay không."
+    },
+    {
+      "word": "失敗",
+      "reading": "しっぱい",
+      "meaningVi": "thất bại, sai sót",
+      "hint": "Trong bài, sai sót nhỏ được coi là tín hiệu để cải thiện cách làm việc."
+    },
+    {
+      "word": "共有",
+      "reading": "きょうゆう",
+      "meaningVi": "chia sẻ (thông tin, kinh nghiệm)",
+      "hint": "Dùng khi chia sẻ thông tin, kinh nghiệm hoặc mục tiêu trong nhóm."
+    },
+    {
+      "word": "効率",
+      "reading": "こうりつ",
+      "meaningVi": "hiệu suất, hiệu quả",
+      "hint": "Bài nêu rằng quá chú trọng hiệu suất có thể làm giảm cơ hội đặt câu hỏi."
+    },
+    {
+      "word": "確認",
+      "reading": "かくにん",
+      "meaningVi": "xác nhận, kiểm tra lại",
+      "hint": "Hành động quan trọng để tránh hiểu nhầm và sai sót trong công việc."
+    },
+    {
+      "word": "工夫",
+      "reading": "くふう",
+      "meaningVi": "sáng tạo cải tiến, tìm cách làm tốt hơn",
+      "hint": "Chỉ những cách làm cụ thể để tạo môi trường dễ trao đổi trong công việc."
+    }
+  ],
+  "passage": [
+    {
+      "id": "p1",
+      "text": "新しく職場に入った人の中には、「わからないことがあれば、すぐに聞いてください」と言われても、実際にはなかなか質問できない人がいる。周囲が忙しそうに見えたり、自分だけ何度も確認するのは申し訳ないと感じたりするからだ。しかし、十分な確認をしないまま仕事を進めれば、小さな失敗が重なり、本人の自信も下がってしまう。新人の成長を助けるためには、質問する側の努力だけでなく、質問しやすい雰囲気を職場の側が用意する必要がある。"
+    },
+    {
+      "id": "p2",
+      "text": "ところが、職場では「自分で考える力を育てるためには、すぐに答えを教えないほうがよい」という意見もある。もちろん、何でもその場で教えればいいわけではない。まず自分で考える時間を持つことは大切だ。ただ、その考えが正しい方向に向かっているかどうかを確認できなければ、かえって遠回りになる場合もある。自分で考えることと、必要なときに相談することは対立するものではなく、両方がそろって初めて仕事の質と効率が上がるのである。"
+    },
+    {
+      "id": "p3",
+      "text": "私の勤務先では、以前、新人に対して「積極的に動いてほしい」とだけ伝えていた。その結果、質問を遠慮したまま作業を進め、後でやり直しになることが何度かあった。そこで今は、指導する側が一日に二回、短い確認の時間を設けている。新人はその時間にまとめて質問してもよいし、緊急のことはその前に聞いてもよいと最初に共有する。こうした工夫を始めてから、失敗は減り、新人自身も「自分で判断してよい部分」と「必ず相談すべき部分」の区別を早く理解できるようになった。質問しやすさとは、単に親切にすることではなく、責任を持って働けるようにするための仕組みなのだ。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "筆者が最も伝えたいことは何か。",
+      "options": [
+        { "index": 0, "text": "新人は失敗しないように、最初から細かい指導を受け続けるべきだ。" },
+        { "index": 1, "text": "質問しやすい仕組みを職場が整えることは、新人が責任を持って働くために重要だ。" },
+        { "index": 2, "text": "効率を上げるには、新人も上司も会話の回数をできるだけ減らすべきだ。" },
+        { "index": 3, "text": "自分で考える力を育てるには、職場で質問する習慣をなくしたほうがよい。" }
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "q2",
+      "text": "第２段落で述べられている内容として、最も適切なものはどれか。",
+      "options": [
+        { "index": 0, "text": "自分で考えることは大切だが、確認や相談がなければ非効率になることもある。" },
+        { "index": 1, "text": "仕事の効率を上げるためには、質問されてもすぐに答えないほうがよい。" },
+        { "index": 2, "text": "自分で考える力と相談する力は、どちらか一方だけあれば十分である。" },
+        { "index": 3, "text": "新人にはまず正解を全部示したうえで、自分の意見を持たせるべきだ。" }
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "q3",
+      "text": "筆者の勤務先で確認の時間を設けた結果、どうなったか。",
+      "options": [
+        { "index": 0, "text": "新人が緊急の場合でも、決められた時間以外は質問しなくなった。" },
+        { "index": 1, "text": "新人が自由に判断できる範囲がなくなり、必ず相談するようになった。" },
+        { "index": 2, "text": "やり直しは減ったが、新人の判断力はあまり変わらなかった。" },
+        { "index": 3, "text": "失敗が減り、どこまで自分で判断し、どこで相談すべきか理解しやすくなった。" }
+      ],
+      "answerIndex": 3
+    }
+  ],
+  "fullTranslationVi": [
+    "Trong số những người mới vào nơi làm việc, có người dù được nói rằng 'nếu có gì không hiểu thì hãy hỏi ngay', nhưng trên thực tế vẫn rất khó đặt câu hỏi. Lý do là vì họ thấy mọi người xung quanh có vẻ bận rộn, hoặc cảm thấy ngại khi chỉ riêng mình phải xác nhận đi xác nhận lại nhiều lần. Tuy nhiên, nếu cứ tiến hành công việc mà không xác nhận đầy đủ, những sai sót nhỏ sẽ chồng chất lên nhau và sự tự tin của bản thân cũng sẽ giảm xuống. Để hỗ trợ sự trưởng thành của người mới, không chỉ cần nỗ lực từ phía người đi hỏi, mà phía nơi làm việc cũng cần chuẩn bị một bầu không khí dễ đặt câu hỏi.",
+    "Tuy vậy, ở nơi làm việc cũng có ý kiến rằng 'để nuôi dưỡng năng lực tự suy nghĩ thì không nên trả lời ngay lập tức'. Dĩ nhiên, không phải cái gì cũng cần giải thích ngay tại chỗ. Trước hết, việc có thời gian để tự suy nghĩ là điều quan trọng. Nhưng nếu không thể xác nhận xem suy nghĩ đó có đi đúng hướng hay không, thì ngược lại có khi còn thành đi đường vòng. Tự suy nghĩ và trao đổi khi cần thiết không phải là hai việc đối lập nhau — chỉ khi có đủ cả hai thì chất lượng công việc và hiệu quả mới tăng lên.",
+    "Ở nơi tôi làm việc, trước đây chúng tôi chỉ nói với người mới rằng 'hãy chủ động hành động'. Kết quả là đã có nhiều lần họ cứ tiếp tục làm trong khi còn ngại hỏi, rồi sau đó phải làm lại. Vì vậy, hiện nay phía người hướng dẫn đặt ra hai lần xác nhận ngắn trong một ngày. Người mới có thể gom câu hỏi để hỏi vào những thời điểm đó, còn việc khẩn cấp thì có thể hỏi trước. Từ khi bắt đầu áp dụng cách làm này, sai sót đã giảm đi, và bản thân người mới cũng nhanh chóng hiểu được đâu là phần mình có thể tự phán đoán, đâu là phần nhất định phải trao đổi. Sự dễ dàng trong việc đặt câu hỏi không đơn thuần là đối xử tử tế, mà là một cơ chế để giúp mọi người làm việc với tinh thần trách nhiệm."
+  ],
+  "tipsVi": [
+    "Bài luận ngắn thường có cấu trúc rõ: đoạn 1 nêu vấn đề, đoạn 2 phân tích/phản biện, đoạn 3 ví dụ thực tế và kết luận. Xác định vai trò từng đoạn trước khi đọc câu hỏi.",
+    "Câu hỏi về ý chính: ưu tiên đọc kỹ câu cuối đoạn cuối — đây thường là nơi tác giả đúc kết quan điểm rõ nhất bằng các cụm như 〜なのだ, 〜ではないだろうか.",
+    "Tránh chọn đáp án nghe hợp lý nhưng có từ cực đoan: 'luôn luôn', 'chỉ cần', 'không cần' — các đáp án sai thường nói quá mức so với bài.",
+    "Câu hỏi chi tiết: dò lại đúng đoạn chứa thông tin, so từng lựa chọn với câu gốc để loại đáp án nhiễu gần giống nhau."
+  ],
+  "explanations": [
+    {
+      "questionIndex": 0,
+      "evidenceParagraphId": "p3",
+      "evidenceSentence": "質問しやすさとは、単に親切にすることではなく、責任を持って働けるようにするための仕組みなのだ。",
+      "correctReasonVi": "Đáp án 2 đúng vì toàn bài nhất quán lập luận rằng người mới không chỉ cần tự cố gắng hỏi, mà nơi làm việc phải tạo cơ chế để họ dễ hỏi. Câu kết bài nhấn mạnh đó là một 「仕組み」(cơ chế) giúp họ làm việc có trách nhiệm.",
+      "distractorReasonsVi": [
+        "Đáp án 1 sai vì bài không nói phải luôn luôn chỉ dẫn thật chi tiết từ đầu đến cuối. Đoạn 2 còn nói không phải cứ gì cũng cần trả lời ngay lập tức.",
+        "Đáp án 3 sai vì bài không chủ trương giảm giao tiếp. Ngược lại, bài cho rằng cần có thời gian xác nhận và trao đổi phù hợp để tránh làm sai.",
+        "Đáp án 4 sai vì bài bác bỏ cách hiểu đối lập giữa tự suy nghĩ và hỏi người khác — tác giả cho rằng hai việc này cần đi cùng nhau."
+      ]
+    },
+    {
+      "questionIndex": 1,
+      "evidenceParagraphId": "p2",
+      "evidenceSentence": "その考えが正しい方向に向かっているかどうかを確認できなければ、かえって遠回りになる場合もある。両方がそろって初めて仕事の質と効率が上がるのである。",
+      "correctReasonVi": "Đáp án 1 đúng vì đoạn 2 nói rõ: tự suy nghĩ là quan trọng, nhưng nếu không thể xác nhận hướng suy nghĩ có đúng hay không thì có khi lại đi đường vòng (= kém hiệu quả). Câu cuối đoạn kết luận phải có đủ cả hai mới nâng cao chất lượng.",
+      "distractorReasonsVi": [
+        "Đáp án 2 sai vì đoạn 2 không khẳng định luôn luôn không nên trả lời ngay. Bài chỉ nói không phải lúc nào cũng cần trả lời ngay, chứ không biến điều đó thành nguyên tắc tuyệt đối.",
+        "Đáp án 3 sai vì tác giả nói rõ hai việc không đối lập nhau và phải có đủ cả hai thì chất lượng công việc và hiệu suất mới tăng — tức là không thể chỉ cần một trong hai.",
+        "Đáp án 4 sai vì bài không nói cần đưa sẵn toàn bộ đáp án đúng cho người mới. Điều đó trái với ý 「まず自分で考える時間を持つことは大切だ」."
+      ]
+    },
+    {
+      "questionIndex": 2,
+      "evidenceParagraphId": "p3",
+      "evidenceSentence": "こうした工夫を始めてから、失敗は減り、新人自身も「自分で判断してよい部分」と「必ず相談すべき部分」の区別を早く理解できるようになった。",
+      "correctReasonVi": "Đáp án 4 đúng vì đoạn 3 nêu trực tiếp kết quả sau khi áp dụng cách làm mới: số lần sai sót giảm xuống, và người mới hiểu nhanh hơn phần nào được tự quyết, phần nào bắt buộc phải hỏi.",
+      "distractorReasonsVi": [
+        "Đáp án 1 sai vì bài nói rõ nếu là việc khẩn cấp thì có thể hỏi trước thời gian xác nhận định kỳ — tức là không bắt buộc phải đợi đến giờ xác nhận.",
+        "Đáp án 2 sai vì bài không hề nói người mới mất hết quyền tự phán đoán. Ngược lại, họ hiểu rõ hơn phạm vi có thể tự quyết.",
+        "Đáp án 3 sai vì bài nói cả hai mặt đều cải thiện: vừa giảm thất bại, vừa hiểu nhanh hơn cách phân biệt khi nào tự quyết và khi nào phải hỏi."
+      ]
+    }
+  ]
+}

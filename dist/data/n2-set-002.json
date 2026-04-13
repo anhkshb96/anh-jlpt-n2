@@ -1,0 +1,180 @@
+{
+  "id": "n2-set-002",
+  "level": "N2",
+  "title": "現代人と自然との関わりについて",
+  "type": "medium",
+  "recommendedTimeSec": 300,
+  "intro": "現代の生活と自然との関係について書かれた意見文です。筆者の主張を読み取りながら問いに答えてください。",
+  "vocabPreview": [
+    {
+      "word": "恩恵",
+      "reading": "おんけい",
+      "meaningVi": "ân huệ, lợi ích (từ thiên nhiên, xã hội)",
+      "hint": "自然の恩恵 = ân huệ của thiên nhiên"
+    },
+    {
+      "word": "希薄",
+      "reading": "きはく",
+      "meaningVi": "loãng, mỏng; (nghĩa bóng) lỏng lẻo, nhạt nhẽo",
+      "hint": "つながりが希薄になる = mối liên kết trở nên lỏng lẻo"
+    },
+    {
+      "word": "効率",
+      "reading": "こうりつ",
+      "meaningVi": "hiệu quả, hiệu suất",
+      "hint": "効率を重視する = coi trọng hiệu suất"
+    },
+    {
+      "word": "見直す",
+      "reading": "みなおす",
+      "meaningVi": "xem xét lại, đánh giá lại",
+      "hint": "価値観を見直す = xem xét lại quan niệm giá trị"
+    },
+    {
+      "word": "距離",
+      "reading": "きょり",
+      "meaningVi": "khoảng cách",
+      "hint": "自然との距離が広がる = khoảng cách với thiên nhiên ngày càng xa"
+    },
+    {
+      "word": "本来",
+      "reading": "ほんらい",
+      "meaningVi": "vốn dĩ, ban đầu, theo đúng nghĩa",
+      "hint": "本来の姿 = hình dạng vốn có"
+    },
+    {
+      "word": "余裕",
+      "reading": "よゆう",
+      "meaningVi": "sự dư dả, thoải mái; thời gian/không gian rảnh rỗi",
+      "hint": "心の余裕 = sự thoải mái trong tâm hồn"
+    }
+  ],
+  "passage": [
+    {
+      "id": "p1",
+      "text": "現代の都市生活において、人々が自然と接する機会はますます少なくなっている。公園や緑地が整備される一方で、多くの人々の日常生活は屋内で完結し、自然の恩恵を直接感じる場面は限られている。こうした変化が、人間と自然との関係にどのような影響を与えているのかについて、改めて考える必要があるのではないだろうか。"
+    },
+    {
+      "id": "p2",
+      "text": "かつて人々は、天気の変化や季節の移り変わりを身をもって経験し、自然と密接に関わりながら生活していた。農業や漁業に従事していた時代には、自然は生活の基盤そのものであり、自然との関係を切り離すことは考えられなかった。しかし現代では、食料も水もエネルギーも、ほとんどの場合、何らかの技術を介して供給される。その結果、自然との直接的なつながりは著しく希薄になってきている。"
+    },
+    {
+      "id": "p3",
+      "text": "この変化には功罪の両面がある。技術の進歩によって、人々は自然災害や食料不足といったリスクから守られるようになった。快適な都市生活を送ることができるのも、こうした技術の恩恵によるところが大きい。しかし一方で、自然から離れることによって、人間本来が持っているはずの感覚が失われつつあるとも言われている。"
+    },
+    {
+      "id": "p4",
+      "text": "特に注目すべきは、現代人が自然に対して「効率性」を求めるようになった点だ。自然体験さえも、短い休暇の中で手軽に得られるものとして消費される傾向がある。登山にしても、観光農園にしても、あらかじめ計画された「安全で快適な自然体験」として提供されるケースが増えている。そこには、予測できない自然の豊かさや危険と向き合う本来の意味での自然体験が欠けているように感じる。"
+    },
+    {
+      "id": "p5",
+      "text": "私は、現代人が自然と向き合う際に最も大切なのは、「心の余裕」だと考えている。効率や計画にとらわれず、ただ自然の中にいることを楽しむ姿勢こそが、希薄になった自然とのつながりを取り戻すための第一歩ではないかと思う。自然との関係を見直すことは、現代社会における私たちの生き方そのものを問い直すことにもつながるのではないだろうか。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "この文章全体を通じて、筆者が最も伝えたいことは何ですか。",
+      "options": [
+        { "index": 0, "text": "都市開発によって自然が失われており、農業や漁業を復活させるべきだ" },
+        { "index": 1, "text": "現代の技術は人々の生活を豊かにしているため、自然との距離は問題ではない" },
+        { "index": 2, "text": "現代人は効率や計画を優先しがちだが、心の余裕を持って自然と向き合うことが大切だ" },
+        { "index": 3, "text": "安全で快適な自然体験プログラムをもっと充実させるべきだ" }
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "q2",
+      "text": "第３段落で筆者が述べている「功罪の両面」とはどのような意味ですか。",
+      "options": [
+        { "index": 0, "text": "技術の進歩はリスクを減らしたが、同時に自然とのつながりを弱めるという側面もある" },
+        { "index": 1, "text": "自然体験は楽しいが、危険を伴うこともある" },
+        { "index": 2, "text": "都市生活は便利だが、農村生活より費用がかかる" },
+        { "index": 3, "text": "自然は人間に恩恵を与えるが、災害ももたらす" }
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "q3",
+      "text": "第４段落で、筆者が現代の自然体験について問題があると感じているのはなぜですか。",
+      "options": [
+        { "index": 0, "text": "自然体験の費用が高くなりすぎているから" },
+        { "index": 1, "text": "計画された安全な体験ばかりで、自然本来の予測不能な豊かさや挑戦が失われているから" },
+        { "index": 2, "text": "休暇が短すぎて、十分な自然体験ができないから" },
+        { "index": 3, "text": "若い世代が登山や農業に興味を持たなくなっているから" }
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "q4",
+      "text": "筆者が「自然との関係を見直すことは、現代社会における私たちの生き方そのものを問い直すことにもつながる」と言うのはなぜだと考えられますか。",
+      "options": [
+        { "index": 0, "text": "自然と向き合う姿勢が、効率や便利さを優先する現代の価値観そのものを反省することにつながるから" },
+        { "index": 1, "text": "自然体験をすることで体力がつき、仕事の効率が上がるから" },
+        { "index": 2, "text": "農業や漁業に関わることで、収入を増やせるから" },
+        { "index": 3, "text": "都市の環境問題を解決するためには、政治的な取り組みが必要だから" }
+      ],
+      "answerIndex": 0
+    }
+  ],
+  "fullTranslationVi": [
+    "Trong cuộc sống đô thị hiện đại, cơ hội tiếp xúc với thiên nhiên của con người ngày càng ít đi. Mặc dù công viên và mảng xanh được xây dựng nhiều hơn, nhưng cuộc sống hàng ngày của phần lớn mọi người lại diễn ra trong nhà, và những khoảnh khắc trực tiếp cảm nhận ân huệ của thiên nhiên trở nên rất hạn chế. Có lẽ chúng ta cần suy ngẫm lại về việc sự thay đổi này đang ảnh hưởng như thế nào đến mối quan hệ giữa con người và thiên nhiên.",
+    "Ngày xưa, con người trực tiếp trải nghiệm sự thay đổi của thời tiết và bốn mùa, sống gắn bó mật thiết với thiên nhiên. Trong thời đại nông nghiệp và đánh cá, thiên nhiên chính là nền tảng của cuộc sống, và không thể tách rời khỏi tự nhiên. Tuy nhiên trong thời đại ngày nay, thực phẩm, nước và năng lượng hầu hết đều được cung cấp thông qua một công nghệ nào đó. Kết quả là, mối liên hệ trực tiếp với thiên nhiên đã trở nên rất lỏng lẻo.",
+    "Sự thay đổi này có cả hai mặt tốt và xấu. Nhờ tiến bộ công nghệ, con người được bảo vệ khỏi các rủi ro như thiên tai và thiếu lương thực. Cuộc sống đô thị tiện nghi mà chúng ta có được cũng phần lớn là nhờ vào những ân huệ của công nghệ đó. Tuy nhiên, mặt khác, người ta cũng nói rằng khi tách khỏi thiên nhiên, những giác quan mà con người vốn nên có đang dần mất đi.",
+    "Điều đặc biệt đáng chú ý là xu hướng con người hiện đại bắt đầu tìm kiếm 'hiệu quả' từ thiên nhiên. Ngay cả trải nghiệm thiên nhiên cũng có xu hướng được tiêu thụ như thứ có thể dễ dàng thu được trong kỳ nghỉ ngắn ngủi. Dù là leo núi hay tham quan vườn nông nghiệp, ngày càng nhiều trường hợp được cung cấp dưới dạng 'trải nghiệm thiên nhiên an toàn và tiện nghi' được lên kế hoạch sẵn. Tôi cảm thấy ở đó thiếu đi trải nghiệm thiên nhiên theo đúng nghĩa gốc của nó — đối mặt với sự phong phú không thể đoán trước và cả nguy hiểm của thiên nhiên.",
+    "Tôi cho rằng điều quan trọng nhất khi người hiện đại đối mặt với thiên nhiên là 'sự thoải mái trong tâm hồn'. Tôi nghĩ rằng thái độ tận hưởng việc chỉ đơn giản là ở trong thiên nhiên, không bị ràng buộc bởi hiệu quả hay kế hoạch, chính là bước đầu tiên để lấy lại mối liên kết với thiên nhiên đã trở nên lỏng lẻo. Xem xét lại mối quan hệ với thiên nhiên cũng có thể dẫn đến việc đặt câu hỏi lại về chính cách sống của chúng ta trong xã hội hiện đại."
+  ],
+  "tipsVi": [
+    "Với bài 中文読解 dạng luận điểm, hãy xác định ngay cấu trúc: đoạn 1 thường là nêu vấn đề, đoạn giữa là phân tích, đoạn cuối là ý kiến/kết luận của tác giả.",
+    "Câu hỏi về ý chính toàn bài: tìm câu thể hiện ý kiến của tác giả, thường dùng các cụm như 「〜と考えている」「〜ではないだろうか」「〜が大切だ」.",
+    "Câu hỏi giải thích từ/cụm từ như 「功罪の両面」: đừng dịch chữ — hãy đọc câu liền trước và sau để hiểu ý tác giả muốn nói cụ thể là gì.",
+    "Chú ý các từ đối lập như 「一方で」「しかし」「〜が、〜」— chúng thường xuất hiện trong câu hỏi về 'lý do tác giả phê phán / không đồng ý với điều gì'.",
+    "Loại trừ đáp án: các đáp án đúng thường bám sát ngôn từ trong bài, còn các đáp án sai thường quá cực đoan, không có trong bài, hoặc lẫn lộn chi tiết từ các đoạn khác."
+  ],
+  "explanations": [
+    {
+      "questionIndex": 0,
+      "evidenceParagraphId": "p5",
+      "evidenceSentence": "効率や計画にとらわれず、ただ自然の中にいることを楽しむ姿勢こそが、希薄になった自然とのつながりを取り戻すための第一歩ではないかと思う。",
+      "correctReasonVi": "Đoạn cuối (đoạn 5) là nơi tác giả trình bày kết luận rõ nhất: không bị ràng buộc bởi hiệu quả và kế hoạch, tận hưởng việc ở trong thiên nhiên, đó là điều tác giả cho là quan trọng nhất. Đây khớp với đáp án 3.",
+      "distractorReasonsVi": [
+        "Đáp án 1 sai vì tác giả không kêu gọi 'phục hồi nông nghiệp' — đây là chi tiết lịch sử được dùng để giải thích bối cảnh, không phải đề xuất của tác giả.",
+        "Đáp án 2 sai vì đây mâu thuẫn với nội dung bài — tác giả lo ngại việc mất kết nối với thiên nhiên, không cho rằng 'khoảng cách không quan trọng'.",
+        "Đáp án 4 sai vì tác giả justamente phê phán xu hướng tạo ra các chương trình thiên nhiên 'an toàn và có kế hoạch sẵn', đây không phải điều tác giả muốn."
+      ]
+    },
+    {
+      "questionIndex": 1,
+      "evidenceParagraphId": "p3",
+      "evidenceSentence": "技術の進歩によって、人々は自然災害や食料不足といったリスクから守られるようになった。しかし一方で、自然から離れることによって、人間本来が持っているはずの感覚が失われつつあるとも言われている。",
+      "correctReasonVi": "Tác giả dùng cấu trúc 'tuy nhiên mặt khác' (しかし一方で) để trình bày hai mặt: (1) công nghệ bảo vệ con người khỏi rủi ro — đó là 功 (điều tốt); (2) làm mất đi cảm giác kết nối với thiên nhiên — đó là 罪 (điều xấu). Đáp án 1 nắm đúng cả hai vế này.",
+      "distractorReasonsVi": [
+        "Đáp án 2 sai vì 'thiên nhiên vui nhưng nguy hiểm' không phải là nội dung của đoạn 3 — đây là nhận xét chung chung, không phải 功罪 mà tác giả nói đến.",
+        "Đáp án 3 sai vì không có so sánh chi phí đô thị và nông thôn nào trong bài.",
+        "Đáp án 4 sai vì 'thiên nhiên mang lại lợi ích và thiên tai' là sự thật hiển nhiên, nhưng không phải là nội dung tác giả muốn truyền đạt trong đoạn 3 với cụm 功罪の両面."
+      ]
+    },
+    {
+      "questionIndex": 2,
+      "evidenceParagraphId": "p4",
+      "evidenceSentence": "そこには、予測できない自然の豊かさや危険と向き合う本来の意味での自然体験が欠けているように感じる。",
+      "correctReasonVi": "Tác giả kết thúc đoạn 4 bằng nhận xét rằng các trải nghiệm thiên nhiên được lên kế hoạch sẵn thiếu đi 'trải nghiệm thiên nhiên theo đúng nghĩa gốc' — tức là đối mặt với sự phong phú và nguy hiểm không thể đoán trước của thiên nhiên. Đáp án 2 nắm đúng điểm này.",
+      "distractorReasonsVi": [
+        "Đáp án 1 sai vì tác giả không đề cập gì đến chi phí trải nghiệm thiên nhiên.",
+        "Đáp án 3 sai vì tác giả không phàn nàn về việc kỳ nghỉ quá ngắn — vấn đề là chất lượng/bản chất của trải nghiệm, không phải thời gian.",
+        "Đáp án 4 sai vì bài không đề cập gì đến 'giới trẻ không còn hứng thú với leo núi hay nông nghiệp'."
+      ]
+    },
+    {
+      "questionIndex": 3,
+      "evidenceParagraphId": "p5",
+      "evidenceSentence": "自然との関係を見直すことは、現代社会における私たちの生き方そのものを問い直すことにもつながるのではないだろうか。",
+      "correctReasonVi": "Tác giả đã dành cả bài để lập luận rằng người hiện đại quá coi trọng 'hiệu quả' và 'kế hoạch' ngay cả khi tiếp xúc với thiên nhiên. Vì vậy, khi nói 'xem xét lại quan hệ với thiên nhiên', điều đó đồng nghĩa với việc xem xét lại toàn bộ quan niệm giá trị về hiệu quả và tiện nghi của xã hội hiện đại. Đáp án 1 nắm đúng mạch lập luận này.",
+      "distractorReasonsVi": [
+        "Đáp án 2 sai vì tác giả không đề cập gì đến thể lực hay hiệu suất công việc — đây là nội dung ngoài bài.",
+        "Đáp án 3 sai vì tác giả không đề cập gì đến thu nhập hay nông nghiệp/ngư nghiệp như một giải pháp kinh tế.",
+        "Đáp án 4 sai vì tác giả không đề cập đến chính sách hay hành động chính trị nào — bài viết tập trung vào thái độ và nhận thức cá nhân, không phải hành động tập thể."
+      ]
+    }
+  ]
+}
