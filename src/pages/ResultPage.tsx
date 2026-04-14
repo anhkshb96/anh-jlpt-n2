@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useParams, useNavigate, useLocation } from 'react-router-dom';
 import { ReadingItem, ReadingResult } from '../types/reading';
 import { validateReadingItem, assertReadingItem } from '../utils/validation';
-import { loadResultForItem } from '../utils/storage';
+import { loadResultForItem, loadCustomItems } from '../utils/storage';
 import ResultSummary from '../components/ResultSummary';
 import ReviewPanel from '../components/ReviewPanel';
 
@@ -27,10 +27,19 @@ export default function ResultPage() {
 
     async function load() {
       try {
-        // Load the reading item
-        const res = await fetch(`/data/${id}.json`);
-        if (!res.ok) throw new Error(`Không tải được đề bài (${res.status})`);
-        const raw: unknown = await res.json();
+        // Kiểm tra localStorage trước (custom items)
+        const customItems = loadCustomItems();
+        const customItem = customItems.find((c) => c.id === id);
+
+        let raw: unknown;
+        if (customItem) {
+          raw = customItem;
+        } else {
+          const res = await fetch(`/data/${encodeURIComponent(id!)}.json`);
+          if (!res.ok) throw new Error(`Không tải được đề bài (${res.status})`);
+          raw = await res.json();
+        }
+
         const { valid, errors } = validateReadingItem(raw);
         if (!valid) throw new Error(`Dữ liệu không hợp lệ: ${errors.join('; ')}`);
 
